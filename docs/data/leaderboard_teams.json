@@ -241,7 +241,7 @@
     "last_played": 1798124400000,
     "best_finish": 2,
     "worst_finish": 146,
-    "avg_finish": 19.6,
+    "avg_finish": 19.5,
     "podiums": 4,
     "first_places": 0,
     "top3_rate": 0.006
@@ -1039,7 +1039,7 @@
     "last_played": 1780668000000,
     "best_finish": 4,
     "worst_finish": 137,
-    "avg_finish": 102.1,
+    "avg_finish": 102.2,
     "podiums": 0,
     "first_places": 0,
     "top3_rate": 0.0
@@ -5371,7 +5371,7 @@
     "last_played": 1794582000000,
     "best_finish": 6,
     "worst_finish": 196,
-    "avg_finish": 78.4,
+    "avg_finish": 78.5,
     "podiums": 0,
     "first_places": 0,
     "top3_rate": 0.0
@@ -7917,7 +7917,7 @@
     "last_played": 1798124400000,
     "best_finish": 9,
     "worst_finish": 198,
-    "avg_finish": 160.0,
+    "avg_finish": 160.1,
     "podiums": 0,
     "first_places": 0,
     "top3_rate": 0.0
@@ -11812,7 +11812,7 @@
     "last_played": 1798124400000,
     "best_finish": 13,
     "worst_finish": 126,
-    "avg_finish": 68.4,
+    "avg_finish": 68.5,
     "podiums": 0,
     "first_places": 0,
     "top3_rate": 0.0
@@ -13140,9 +13140,9 @@
     "avg_points": 0.0,
     "active_since": 1778162400000,
     "last_played": 1778162400000,
-    "best_finish": 37,
-    "worst_finish": 37,
-    "avg_finish": 37.0,
+    "best_finish": 38,
+    "worst_finish": 38,
+    "avg_finish": 38.0,
     "podiums": 0,
     "first_places": 0,
     "top3_rate": 0.0
